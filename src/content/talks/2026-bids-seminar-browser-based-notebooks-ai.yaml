@@ -1,0 +1,10 @@
+event: "BIDS Seminar"
+date: "2026-11-10"
+title: "Browser-Based Notebooks and AI"
+location: "Berkeley, CA, USA"
+tags:
+  - Jupyter
+  - JupyterLite
+  - AI
+videoUrl: "https://www.youtube.com/watch?v=7CCfZeqlaIw"
+description: ""
